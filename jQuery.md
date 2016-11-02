@@ -5,7 +5,8 @@
   });
 </script>
 ```
-*  [Target HTML Elements with Selectors Using jQuery](https://www.freecodecamp.com/challenges/target-html-elements-with-selectors-using-jquery)
+*  [Target HTML Elements with Selectors Using jQuery](https://www.freecodecamp.com/challenges/target-html-elements-with-selectors-using-jquery)  
+*Make the buttons bounce*
 ```
 <script>
   $(document).ready(function() {
