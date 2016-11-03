@@ -14,3 +14,75 @@
   });
 </script>
 ```
+*  [Target Elements by Class Using jQuery](https://www.freecodecamp.com/challenges/target-elements-by-class-using-jquery)  
+*Make all elements with the class* `well` *shake*
+```
+<script>
+  $(document).ready(function() {
+    $(".well").addClass("animated shake");
+  });
+</script>
+```
+*  [Target Elements by ID Using jQuery](https://www.freecodecamp.com/challenges/target-elements-by-id-using-jquery)  
+*Make the button named* `#target3` *fadeout*  
+```
+<script>
+  $(document).ready(function() {
+    $("#target3").addClass("animated fadeout")
+  });
+</script>
+```
+*  [Target the same element with multiple jQuery Selectors](https://www.freecodecamp.com/challenges/target-the-same-element-with-multiple-jquery-selectors)   
+*Three ways of targeting elements: by type:* `$("button")` *, by class:* `$(".btn")` *, and by id* `$("#target1")`
+```
+<script>
+  $(document).ready(function() {
+    $("button").addClass("animated");
+    $(".btn").addClass("shake");
+    $("#target1").addClass("btn-primary")
+  });
+</script>
+
+<!-- Only change code above this line. -->
+
+<div class="container-fluid">
+  <h3 class="text-primary text-center">jQuery Playground</h3>
+  <div class="row">
+    <div class="col-xs-6">
+      <h4>#left-well</h4>
+      <div class="well" id="left-well">
+        <button class="btn btn-default target" id="target1">#target1</button>
+        <button class="btn btn-default target" id="target2">#target2</button>
+        <button class="btn btn-default target" id="target3">#target3</button>
+      </div>
+    </div>
+    <div class="col-xs-6">
+      <h4>#right-well</h4>
+      <div class="well" id="right-well">
+        <button class="btn btn-default target" id="target4">#target4</button>
+        <button class="btn btn-default target" id="target5">#target5</button>
+        <button class="btn btn-default target" id="target6">#target6</button>
+      </div>
+    </div>
+  </div>
+</div>
+```
+*  [Remove Classes from an element with jQuery](https://www.freecodecamp.com/challenges/remove-classes-from-an-element-with-jquery)   
+*Remove Classes for specific elements*
+```
+<script>
+  $(document).ready(function() {
+    $("button").addClass("animated bounce");
+    $("button").removeClass("btn-default");
+  });
+</script>
+```
+*  [Change the CSS of an Element Using jQuery](https://www.freecodecamp.com/challenges/change-the-css-of-an-element-using-jquery)  
+*change the CSS of an HTML element directly with jQuery using* `.css()`
+```
+<script>
+  $(document).ready(function() {
+    $("#target1").css("color","red");
+  });
+</script>
+```
