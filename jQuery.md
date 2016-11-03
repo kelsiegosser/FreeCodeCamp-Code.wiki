@@ -1,5 +1,5 @@
 * [Learn How Script Tags and Document Ready Work](https://www.freecodecamp.com/challenges/learn-how-script-tags-and-document-ready-work)
-```
+```HTML
 <script>
   $(document).ready(function() {
   });
@@ -7,7 +7,7 @@
 ```
 *  [Target HTML Elements with Selectors Using jQuery](https://www.freecodecamp.com/challenges/target-html-elements-with-selectors-using-jquery)  
 *Make the buttons bounce*
-```
+```HTML
 <script>
   $(document).ready(function() {
     $("button").addClass("animated bounce");
@@ -16,7 +16,7 @@
 ```
 *  [Target Elements by Class Using jQuery](https://www.freecodecamp.com/challenges/target-elements-by-class-using-jquery)  
 *Make all elements with the class* `well` *shake*
-```
+```HTML
 <script>
   $(document).ready(function() {
     $(".well").addClass("animated shake");
@@ -25,7 +25,7 @@
 ```
 *  [Target Elements by ID Using jQuery](https://www.freecodecamp.com/challenges/target-elements-by-id-using-jquery)  
 *Make the button named* `#target3` *fadeout*  
-```
+```HTML
 <script>
   $(document).ready(function() {
     $("#target3").addClass("animated fadeout")
@@ -34,7 +34,7 @@
 ```
 *  [Target the same element with multiple jQuery Selectors](https://www.freecodecamp.com/challenges/target-the-same-element-with-multiple-jquery-selectors)   
 *Three ways of targeting elements: by type:* `$("button")` *, by class:* `$(".btn")` *, and by id* `$("#target1")`
-```
+```HTML
 <script>
   $(document).ready(function() {
     $("button").addClass("animated");
@@ -42,9 +42,7 @@
     $("#target1").addClass("btn-primary")
   });
 </script>
-
 <!-- Only change code above this line. -->
-
 <div class="container-fluid">
   <h3 class="text-primary text-center">jQuery Playground</h3>
   <div class="row">
@@ -69,7 +67,7 @@
 ```
 *  [Remove Classes from an element with jQuery](https://www.freecodecamp.com/challenges/remove-classes-from-an-element-with-jquery)   
 *Remove Classes for specific elements*
-```
+```HTML
 <script>
   $(document).ready(function() {
     $("button").addClass("animated bounce");
@@ -79,7 +77,7 @@
 ```
 *  [Change the CSS of an Element Using jQuery](https://www.freecodecamp.com/challenges/change-the-css-of-an-element-using-jquery)  
 *change the CSS of an HTML element directly with jQuery using* `.css()`
-```
+```HTML
 <script>
   $(document).ready(function() {
     $("#target1").css("color","red");
@@ -88,7 +86,7 @@
 ```
 *  [Disable an Element Using jQuery](https://www.freecodecamp.com/challenges/disable-an-element-using-jquery)  
 *Change the non-CSS properties of HTML elements with jQuery (ex - disabling buttons - #target1)*
-```
+```HTML
 <script>
   $(document).ready(function() {
     $("#target1").prop("disabled", true);
@@ -97,7 +95,7 @@
 ```
 *  [Change Text Inside an Element Using jQuery](https://www.freecodecamp.com/challenges/change-text-inside-an-element-using-jquery)  
 *jQuery has a function called* `.html()` *that lets you add HTML tags and text within an element.*
-```
+```HTML
 <script>
   $(document).ready(function() {
     $("#target4").html("<em>#target4</em>");
@@ -107,7 +105,7 @@
 `<em></em>` means emphasize
 *  [Remove an Element Using jQuery](https://www.freecodecamp.com/challenges/remove-an-element-using-jquery)  
 *jQuery has a function called* `.remove()` *that will remove an HTML element entirely*
-```
+```HTML
 <script>
   $(document).ready(function() {
     $("#target4").remove();
@@ -116,7 +114,7 @@
 ```
 *  [Use appendTo to Move Elements with jQuery](https://www.freecodecamp.com/challenges/use-appendto-to-move-elements-with-jquery)  
 *jQuery has a function called* `appendTo()` *that allows you to select HTML elements and append them to another element.(appending the target 2 button from left-well to right-well)*
-```
+```HTML
 <script>
   $(document).ready(function() {
     $("#target2").appendTo("#right-well");
