@@ -104,3 +104,13 @@
   });
 </script>
 ```
+`<em></em>` means emphasize
+*  [Remove an Element Using jQuery](https://www.freecodecamp.com/challenges/remove-an-element-using-jquery)  
+*jQuery has a function called* `.remove()` *that will remove an HTML element entirely*
+```
+<script>
+  $(document).ready(function() {
+    $("#target4").remove();
+  });
+</script>
+```
