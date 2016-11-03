@@ -86,3 +86,21 @@
   });
 </script>
 ```
+*  [Disable an Element Using jQuery](https://www.freecodecamp.com/challenges/disable-an-element-using-jquery)  
+*Change the non-CSS properties of HTML elements with jQuery (ex - disabling buttons - #target1)*
+```
+<script>
+  $(document).ready(function() {
+    $("#target1").prop("disabled", true);
+  });
+</script>
+```
+*  [Change Text Inside an Element Using jQuery](https://www.freecodecamp.com/challenges/change-text-inside-an-element-using-jquery)  
+*jQuery has a function called* `.html()` *that lets you add HTML tags and text within an element.*
+```
+<script>
+  $(document).ready(function() {
+    $("#target4").html("<em>#target4</em>");
+  });
+</script>
+```
