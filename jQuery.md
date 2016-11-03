@@ -114,3 +114,12 @@
   });
 </script>
 ```
+*  [Use appendTo to Move Elements with jQuery](https://www.freecodecamp.com/challenges/use-appendto-to-move-elements-with-jquery)  
+*jQuery has a function called* `appendTo()` *that allows you to select HTML elements and append them to another element.(appending the target 2 button from left-well to right-well)*
+```
+<script>
+  $(document).ready(function() {
+    $("#target2").appendTo("#right-well");
+  });
+</script>
+```
