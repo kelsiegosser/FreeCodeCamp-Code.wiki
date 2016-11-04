@@ -121,3 +121,23 @@
   });
 </script>
 ```
+*  [Clone an Element Using jQuery](https://www.freecodecamp.com/challenges/clone-an-element-using-jquery)   
+*jQuery has a function called* `clone()` *that makes a copy of an element.*
+```HTML
+<script>
+  $(document).ready(function() {
+    $("#target5").clone().appendTo("#left-well");
+  });
+</script>
+```
+Ex) `$("#target2").clone().appendTo("#right-well");`
+This involves sticking two jQuery functions togethe called function chaining and it's a convenient way to get things done with jQuery.
+*  [Target the Parent of an Element Using jQuery](https://www.freecodecamp.com/challenges/target-the-parent-of-an-element-using-jquery)   
+*Every HTML element has a parent element from which it inherits properties. Ex) your jQuery Playground* `h3` *element has the parent element of* `<div class="container-fluid">`*, which itself has the parent body.*
+```HTML
+<script>
+  $(document).ready(function() {
+    $("#target1").parent().css("background-color","red")
+  });
+</script>
+```
