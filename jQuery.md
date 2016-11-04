@@ -133,11 +133,21 @@
 Ex) `$("#target2").clone().appendTo("#right-well");`
 This involves sticking two jQuery functions togethe called function chaining and it's a convenient way to get things done with jQuery.
 *  [Target the Parent of an Element Using jQuery](https://www.freecodecamp.com/challenges/target-the-parent-of-an-element-using-jquery)   
-*Every HTML element has a parent element from which it inherits properties. Ex) your jQuery Playground* `h3` *element has the parent element of* `<div class="container-fluid">`*, which itself has the parent body.*
+*Every HTML element has a parent element from which it inherits properties.*   
+Ex) your jQuery Playground `h3` element has the parent element of `<div class="container-fluid">`, which itself has the parent body.
 ```HTML
 <script>
   $(document).ready(function() {
     $("#target1").parent().css("background-color","red")
+  });
+</script>
+```
+*  [Target the Children of an Element Using jQuery](https://www.freecodecamp.com/challenges/target-the-children-of-an-element-using-jquery)   
+*jQuery has a function called* `children()` *that allows you to access the children of whichever element you've selected.*
+```HTML
+<script>
+  $(document).ready(function() {
+    $("#right-well").children().css("color","orange");
   });
 </script>
 ```
