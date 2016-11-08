@@ -151,3 +151,13 @@ Ex) your jQuery Playground `h3` element has the parent element of `<div class="c
   });
 </script>
 ```
+*  [Target a Specific Child of an Element Using jQuery](https://www.freecodecamp.com/challenges/target-a-specific-child-of-an-element-using-jquery)   
+*jQuery uses CSS Selectors to target elements.* `target:nth-child(n)` *css selector allows you to select all the nth elements with the target class or element type.*
+```HTML
+<script>
+  $(document).ready(function() {
+    $(".target:nth-child(2)").addClass("animated bounce");
+  });
+</script>
+```
+*  [Target Even Numbered Elements Using jQuery](https://www.freecodecamp.com/challenges/target-even-numbered-elements-using-jquery)
