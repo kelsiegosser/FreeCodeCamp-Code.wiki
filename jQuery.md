@@ -160,7 +160,7 @@ Ex) your jQuery Playground `h3` element has the parent element of `<div class="c
   });
 </script>
 ```
-*  [Target Even Numbered Elements Using jQuery](https://www.freecodecamp.com/challenges/target-even-numbered-elements-using-jquery)
+*  [Target Even Numbered Elements Using jQuery](https://www.freecodecamp.com/challenges/target-even-numbered-elements-using-jquery)  
 *Note that jQuery is zero-indexed, meaning that, counter-intuitively, :odd selects the second element, fourth element, and so on.*  
 ```HTML
 <script>
@@ -169,7 +169,7 @@ Ex) your jQuery Playground `h3` element has the parent element of `<div class="c
   });
 </script>
 ```
-*  [Use jQuery to Modify the Entire Page](https://www.freecodecamp.com/challenges/use-jquery-to-modify-the-entire-page)
+*  [Use jQuery to Modify the Entire Page](https://www.freecodecamp.com/challenges/use-jquery-to-modify-the-entire-page)  
 *jQuery can target the* `body` *element as well.*  
 ```HTML
 <script>
